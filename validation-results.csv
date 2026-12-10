@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"Sales 200.00, cost 120.00, profit 80.00.","Sales 200.00, cost 120.00, profit 80.00.",PASS,"Synthetic fixture. order_id='ORD-9001', date='2026-01-15', region='North', category='Home', quantity='2', unit_price='100', unit_cost='60', returned='0'"
+T02,Missing or empty input,Excluded. Missing unit_price.,Excluded. Missing unit_price.,PASS,"Synthetic fixture. order_id='ORD-9001', date='2026-01-15', region='North', category='Home', quantity='2', unit_price='', unit_cost='60', returned='0'"
+T03,Constraint violation,Excluded. Invalid quantity.,Excluded. Invalid quantity.,PASS,"Synthetic fixture. order_id='ORD-9001', date='2026-01-15', region='North', category='Home', quantity='-1', unit_price='100', unit_cost='60', returned='0'"
+T04,Returned transaction,"Sales 0.00, cost 0.00, profit 0.00.","Sales 0.00, cost 0.00, profit 0.00.",PASS,"Synthetic fixture. order_id='ORD-9001', date='2026-01-15', region='North', category='Home', quantity='2', unit_price='100', unit_cost='60', returned='1'"
